@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.nav{
+    background-color: #E6A61B;
+    position: sticky;
+    top: 0;
+    height: 50px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-logo{
+    color: black;
+    font-weight: 900;
+    text-decoration: underline;
+    padding-top: 15px;
+    padding-left: 25px;
+}
+.nav-right{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+}
+.nav-link{
+    text-decoration: none;
+    color: black;
+    margin-top: 15px;
+}
+.landing-section{
+    width: 100vw;
+    margin-top: 40px;
+    display: flex;
+}
+.landing-left{
+    width: 60%;
+}
+.landing-heading{
+    font-weight: 900;
+    padding: 22px;
+}
+.landing-left>p{
+    padding-left: 22px;
+}
+.landing-btn{
+    margin-top: 30px;
+    margin-left: 22px;
+    font-size: 20px;
+    padding: 10px 70px 10px 70px;
+    border: none;
+    border-radius: 30px;
+    background-color: #E6A61B;
+    font-weight: 600;
+}
+.landing-right{
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+.landing-right>img{
+    height: 300px;
+    width: 250px;
+}
+.contact-us{
+    width: 100vw;
+    margin-top: 50px;
+}
+.contact-heading{
+    font-weight: 600;
+    color: #E6A61B;
+    padding-left: 22px;
+    padding-bottom: 35px;
+}
+.section2-name{
+    outline: none;
+    border: 1px solid #E6A61B;
+    width: 90%;
+    padding: 10px;
+    margin: 10px 10px 10px 30px;
+    border-radius: 20px;
+    background-color: black;
+    color: #E6A61B;
+}
+.section2::placeholder{
+    color:#E6A61B
+}
+.section2-info{
+    outline: none;
+    border: 1px solid #E6A61B;
+    width: 43.5%;
+    padding: 10px;
+    margin: 10px 10px 10px 30px;
+    border-radius: 20px;
+    background-color: black;
+    color: #E6A61B;
+    display: inline-block;
+}
+.section2-submit{
+    margin: 30px 0 30px 650px;
+    padding: 10px 40px 10px 40px;
+    font-weight: 800;
+    border: none;
+    border-radius: 20px;
+    background-color: #E6A61B;
+}
+table{
+    border: 2px solid #E6A61B;
+    border-collapse: collapse;
+    margin: 15px 10px 20px 250px;
+    width: 65vw;
+    height: 450px;
+    text-align: center;
+    color: #E6A61B;
+}
+table>tfoot{
+    background-color: #E6A61B;
+    color: black;
+}
+tr,td{
+    border: 2px solid #E6A61B;
+}
+
